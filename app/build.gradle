@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'org.freecad.launcher'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'org.freecad.launcher'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
+}
