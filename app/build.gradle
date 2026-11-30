@@ -3,12 +3,12 @@ plugins {
 }
 
 android {
-    namespace 'org.freecad.launcher'
+    namespace 'com.gholamreza007.freecadlauncher'
     compileSdk 35
 
     defaultConfig {
-        applicationId 'org.freecad.launcher'
-        minSdk 23
+        applicationId 'com.gholamreza007.freecadlauncher'
+        minSdk 26
         targetSdk 28
         versionCode 1
         versionName '1.0'
